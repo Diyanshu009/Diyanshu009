@@ -6,4 +6,4 @@ CS student at UT Arlington (2028). I write systems software, and the tests that 
 
 **Now (since Aug 2026):** independent research on making AI-written fixes trustworthy when the failing data can't be shared (private for now).
 
-Looking for **Summer 2027** internships in systems, infrastructure, developer tools or AI reliability · [LinkedIn](https://www.linkedin.com/in/diyanshu-goli) · [orangecountyhyd.in](https://orangecountyhyd.in), a site I built as an intern and still maintain
+Looking for **Summer 2027** internships in systems, infrastructure, backend or developer tools · [LinkedIn](https://www.linkedin.com/in/diyanshu-goli) · [orangecountyhyd.in](https://orangecountyhyd.in), a site I built as an intern and still maintain
